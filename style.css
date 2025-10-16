@@ -1,0 +1,112 @@
+/*
+ * Stylesheet for APEXONE Sales Snapshot
+ *
+ * The design uses a clean, modern aesthetic inspired by dark mode dashboards.  
+ * A black header and footer frame the page, while the main area sits on a light
+ * background for contrast. Buttons and interactive elements use a bold blue.
+ */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f9fc;
+  color: #212529;
+}
+
+header {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+  height: 64px;
+  width: auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.search {
+  margin-bottom: 40px;
+}
+
+.search h2 {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #212529;
+}
+
+.search .description {
+  margin-bottom: 16px;
+  color: #6c757d;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.search input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+}
+
+.search button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search button:hover {
+  background-color: #0056b3;
+}
+
+.results h2 {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+#results-container {
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  min-height: 120px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+footer {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  margin-top: 40px;
+  font-size: 0.875rem;
+}
